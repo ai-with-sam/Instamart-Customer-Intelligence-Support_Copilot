@@ -339,3 +339,19 @@ The trade-off is adaptability. If an order is missing, cancelled, or otherwise d
 - **Policy RAG:** TF-IDF retrieval is lexical and may miss semantically relevant content. Overlap improved fact coverage in the evaluation, but answers still need evidence checks and an explicit fallback for unsupported questions.
 - **Refund safety:** The agent uses simulated tools and a local database, not a payment gateway. The ledger records a repeated refund for ORD-100048 because S1 and the crash/resume demonstration are separate runs. A real system should enforce idempotency keys, durable transaction boundaries, authorization checks, and audit controls to prevent duplicate refunds.
 - **Next steps:** Test on representative, permissioned data; validate model performance across time-based holdouts; broaden privacy detection; measure retrieval quality on more policy questions; and add idempotent, transaction-safe refund execution before any real payment integration.
+
+## 📊 Project Visuals
+
+### 1. Project Architecture
+![Project Architecture](docs/images/01_project_overview.png)
+
+### 2. Customer Segmentation – RFM & K-Means
+![Customer Segmentation](docs/images/02_customer_segmentation.png)
+
+### 3. Customer Lapse Prediction – ML Performance
+![ML Model Performance](docs/images/03_lapse_model_metrics.png)
+
+### 4. Policy RAG & Intelligent Refund Agent
+![RAG and Refund Agent](docs/images/04_rag_refund_agent.png)
+
+*Visualizations based on synthetic data and offline prototype evaluation.*
